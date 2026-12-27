@@ -32,7 +32,7 @@ Discovery used serialized Search calls followed by Inspect for every selected ca
 | 2 | goonie - gooey ft iayze | gooey - GOONIE, iayze | `spotify:track:5irdISp39LC6kD10muguYh` |
 | 3 | $oFaygo - Rock Out | Rock Out! - SoFaygo | `spotify:track:6fNlPrHOIAtVLXHuBE23Vl` |
 | 4 | Lil Shine - God | God - Lil Shine, `Shine Forever` | `spotify:track:2NpCynruGo9XeJPiq4SzB9` |
-| 5 | Lil Gohan - Saints Row | Saints Row - Lil Gohan, `Dragon Rush 2` | `spotify:track:0w7x8ZkT6Yz1eKKKGz1CBG` |
+| 5 | An independent artist's song, by exact title and artist | The exact match | Recorded privately |
 
 The durable Source is `examples/final-review-sample.yaml`. Default Build created and verified [My Perfect Playlist](https://open.spotify.com/playlist/4t20ivHxAQtDiMnGINvsmL) with five tracks. A separate Verify command compared the local Source with the Spotify playlist and returned an exact five-track match. Spotify read-back reported:
 
